@@ -1,6 +1,5 @@
-# [THEORY] Theory 1: First Verilog Elements
-
-This first task needs only a small part of Verilog, but it is important to understand the role of each element before writing code.
+| :memo:        theory |
+|----------------------|
 
 ## Module Definition
 
@@ -49,7 +48,7 @@ In this example:
 - `o_b` is an output
 - `wire` is a simple signal type for connections
 
-Common naming style used in this project:
+Common naming style used in these examples:
 
 - `i_` for input
 - `o_` for output
@@ -67,7 +66,7 @@ In older Verilog code, `reg` is often used for signals assigned inside an `alway
 
 In SystemVerilog, `logic` is usually easier to read and explain.
 
-In this project:
+In this material:
 
 - use `logic` for signals assigned in `always` blocks
 - use `wire` for simple continuous connections shown with `assign`
@@ -134,7 +133,7 @@ There are two common uses:
 - combinational `always`
 - sequential `always`
 
-For Task 1, the most important one is sequential `always`, because a counter stores a value.
+One important use here is sequential `always`, because a counter stores a value.
 
 Combinational example form:
 
@@ -182,7 +181,7 @@ Without a reset:
 
 - the initial value of registers may be unknown in simulation
 
-In this project:
+In this material:
 
 - values update on the positive edge of the clock
 - reset is active-low
@@ -208,7 +207,7 @@ Non-blocking assignment:
 a <= b;
 ```
 
-Basic rule for this project:
+Basic rule used here:
 
 - use `<=` in clocked sequential logic
 - use `=` in simple combinational procedural logic
@@ -278,7 +277,7 @@ then `r_b` would see the new value of `r_a` immediately inside the block, which 
 
 A register is a signal that stores a value between clock edges.
 
-For this task, the main useful data types are:
+The main useful data types here are:
 
 - `wire`
 - `logic`
@@ -352,7 +351,7 @@ end else begin
 end
 ```
 
-This is the base pattern for the first task.
+This is a common base pattern for sequential logic with enable control.
 
 ## Basic Operators
 
@@ -400,4 +399,4 @@ These expressions may be used:
 > Use active-low reset everywhere: `if (!i_rst_n) ...`
 
 > [!TIP]
-> For Task 1, focus on understanding ports, one clocked `always` block, `if`, expressions, and `<=`.
+> Focus first on ports, one clocked `always` block, `if`, expressions, and `<=`.

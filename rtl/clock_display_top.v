@@ -1,4 +1,4 @@
-// Task 7
+// Task 6
 // File: clock_display_top.v
 //
 // Top-level clock module with counter instances and seven-segment outputs.

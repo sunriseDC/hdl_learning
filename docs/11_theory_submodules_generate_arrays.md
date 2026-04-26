@@ -1,4 +1,5 @@
-# [THEORY] Theory 7: Submodules, `generate`, `for`, And Arrays
+| :memo:        theory |
+|----------------------|
 
 Large hardware is usually built from smaller modules.
 
@@ -49,7 +50,7 @@ Example idea:
 
 Arrays are useful when several similar signals must be grouped together.
 
-In this task, arrays can help group:
+Arrays can help group:
 
 - digit values
 - seven-segment outputs
@@ -81,9 +82,9 @@ So this is an array of six 4-bit vectors.
 
 This is useful for six clock digits.
 
-## Why `generate` Fits This Task
+## Why `generate` Fits This Kind Of Structure
 
-The clock top module will have several decoder instances of the same type.
+A clock top module may have several decoder instances of the same type.
 
 Instead of writing each decoder instance by hand, a `generate` block can create them from an array of digit signals.
 

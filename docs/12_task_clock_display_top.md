@@ -1,4 +1,7 @@
-# [TASK] Task 7: Top Module With Counters And Generated Decoders
+| :zap:         practice |
+|------------------------|
+
+# Task 6: Top Module With Counters And Generated Decoders
 
 Create a top module that connects counter instances and seven-segment decoders.
 

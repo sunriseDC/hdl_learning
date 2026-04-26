@@ -1,4 +1,7 @@
-# [TASK] Task 1: Counter With Input Limit
+| :zap:         practice |
+|------------------------|
+
+# Task 1: Counter With Input Limit
 
 Create a module that counts from `0` to a maximum value provided through an input.
 

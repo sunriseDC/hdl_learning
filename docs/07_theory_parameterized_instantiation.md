@@ -1,4 +1,5 @@
-# [THEORY] Theory 4: Instantiation Of Parameterized Modules
+| :memo:        theory |
+|----------------------|
 
 Parameterized modules are instantiated with an optional parameter override block.
 

@@ -1,4 +1,7 @@
-# [TASK] Task 6: Digit To Seven-Segment Decoder With TB
+| :zap:         practice |
+|------------------------|
+
+# Task 5: Digit To Seven-Segment Decoder With TB
 
 Create a module that converts one decimal digit into seven-segment control bits.
 

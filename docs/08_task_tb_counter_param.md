@@ -1,4 +1,7 @@
-# [TASK] Task 4: Testbench For Parameterized Counter
+| :zap:         practice |
+|------------------------|
+
+# Task 4: Testbench For Parameterized Counter
 
 Write a testbench for the parameterized counter.
 

@@ -1,4 +1,5 @@
-# [THEORY] Theory 6: `case` Statement Usage
+| :memo:        theory |
+|----------------------|
 
 The `case` statement is used when one expression must select one of several actions or output values.
 
@@ -41,7 +42,7 @@ end
 
 `default` gives defined behavior for unexpected input values.
 
-For this task, that means:
+In such situations, that means:
 
 - invalid digit values should still produce a known output
 

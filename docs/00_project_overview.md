@@ -1,4 +1,6 @@
-# [OVERVIEW] Project Overview
+<p><span style="display:inline-block;padding:4px 10px;border-radius:999px;background:#FFF4E5;color:#B06000;font-weight:600;">◌ Overview</span></p>
+
+# Project Overview
 
 This is a beginner Verilog task for learning how to build a digital clock step by step.
 
@@ -48,7 +50,21 @@ This task is designed for a first introduction to Verilog:
 
 ## Xcelium
 
-Helper scripts are available in [scripts](/Users/oleksandrmehed/Documents/incubator/scripts).
+Per-task simulation folders are available under [tb](/Users/oleksandrmehed/Documents/incubator/tb).
+
+Examples:
+
+- [tb/2_sim](/Users/oleksandrmehed/Documents/incubator/tb/2_sim)
+- [tb/4_sim](/Users/oleksandrmehed/Documents/incubator/tb/4_sim)
+- [tb/5_sim](/Users/oleksandrmehed/Documents/incubator/tb/5_sim)
+- [tb/6_sim](/Users/oleksandrmehed/Documents/incubator/tb/6_sim)
+
+Each such folder contains:
+
+- `filelist.f`
+- `run.sh`
+
+The folder number matches the task number.
 
 > [!TIP]
 > Keep the first testbenches very small. A short self-checking TB is better than a large TB with no checks.

@@ -1,4 +1,5 @@
-# [THEORY] Theory 3: Runtime Configuration And Parameters
+| :memo:        theory |
+|----------------------|
 
 An input port carries a value that may change during simulation.
 
@@ -114,7 +115,7 @@ Examples:
 - combinational decoder output depends only on current inputs
 - counter output depends on current inputs and stored count value
 
-For these two counter versions:
+For the two styles shown here:
 
 - the parameter-based version has a fixed structural limit
 - the input-based version has a runtime-controlled limit

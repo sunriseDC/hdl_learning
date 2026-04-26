@@ -1,6 +1,5 @@
-# [THEORY] Theory 2: First Testbench Basics
-
-The second step is the first verification step.
+| :memo:        theory |
+|----------------------|
 
 A testbench is a simulation-only module used to check the design.
 
@@ -28,7 +27,7 @@ A testbench helps check:
 - counting behavior
 - wrap behavior
 
-This is why each task should be checked before moving further.
+This is why verification is important before changing the design further.
 
 ## Top Module For Simulation
 
@@ -75,7 +74,7 @@ This means:
 
 ### How Port Connections Work
 
-This project uses named port connections:
+Named port connections are used in the examples below:
 
 ```verilog
 .i_clk(clk)
@@ -219,4 +218,4 @@ This creates a clock that toggles every `5` time units.
 > A testbench is written to verify the design. It is not synthesized into hardware.
 
 > [!TIP]
-> The first TB should stay small and easy to read.
+> A first TB should stay small and easy to read.

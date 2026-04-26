@@ -8,9 +8,8 @@ The work is split into small checked steps:
 2. Testbench for the counter with input limit
 3. Counter with maximum value set by parameter
 4. Testbench for the parameterized counter
-5. Top module for the clock device
-6. Digit to seven-segment decoder with testbench
-7. Top module with counters and generated decoders
+5. Digit to seven-segment decoder with testbench
+6. Top module with counters and generated decoders
 
 ## Who This Is For
 
@@ -54,9 +53,7 @@ Read them in sequence:
 
 - `docs/` ordered theory and task files
 - `rtl/` starter RTL module skeletons
-- `tb/` starter testbench skeletons
-- `sim/filelists/` Xcelium file lists
-- `scripts/` helper scripts for `xrun`
+- `tb/` starter testbench skeletons and per-task simulation folders
 - `example/` scratch notes kept from the original workspace
 
 ## Notes

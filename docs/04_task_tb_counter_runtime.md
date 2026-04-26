@@ -1,4 +1,7 @@
-# [TASK] Task 2: Testbench For Counter With Input Limit
+| :zap:         practice |
+|------------------------|
+
+# Task 2: Testbench For Counter With Input Limit
 
 Write a testbench for the counter with runtime maximum value.
 

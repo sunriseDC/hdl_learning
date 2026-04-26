@@ -1,4 +1,4 @@
-// Task 6
+// Task 5
 // File: seven_seg_decoder.v
 //
 // Seven-segment decoder for one decimal digit.

@@ -1,4 +1,7 @@
-# [TASK] Task 3: Counter With Parameter Limit
+| :zap:         practice |
+|------------------------|
+
+# Task 3: Counter With Parameter Limit
 
 Create a module that counts from `0` to a maximum value set by parameter.
 
